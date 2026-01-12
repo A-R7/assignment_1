@@ -1,0 +1,16 @@
+Problem Statement by KUSH SHAH :-
+Workflow for UI Automation and creating test case as discussed
+Got to https://bstackdemo.com/
+Select mobile given via config or input in the script and add to cart
+Complete the checkout workflow with login and payment(use dummy details)
+
+Solution What I did step wise 
+
+1. Launch: I opened a Chrome browser window.
+2. Visit: I Int to the website URL.
+3. Loop: I started going through our list of phones one by one.
+4. Add to Cart: I found the specific phone by its name (using Xpath) and clicked its "Add to Cart" button.
+5. Checkout: I clicked the checkout button.
+6. Login: I clciked the dropdown selected the username and password and clicked login.
+7. Fill Details: I typed in the shipping name and address.
+8. Finish: I clicked submit, downloaded the receipt, and closed the browser(5 sec skeep to see finish).
